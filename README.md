@@ -2,7 +2,7 @@
 
 **A real-time multiplayer UNO-style card game for 2 to 5 players.** Built with Flutter and Go, talking over GraphQL subscriptions. No sign-up: create a room, share the link, play.
 
-### 🎮 [Play it in your browser → unoweb-a8cb2.web.app](https://unoweb-a8cb2.web.app/)
+### 🎮 [Play in your browser](https://unoweb-a8cb2.web.app/) &nbsp;·&nbsp; 📱 [Download for Android (APK)](https://github.com/Ojasv24/Uno/releases/latest/download/ouno.apk)
 
 ![OUNO home screen](docs/screenshots/home.png)
 
@@ -26,6 +26,10 @@
 - **Drop-outs handled**: if you lose connection, join again with the same name within 3 minutes to get your seat back. After that you leave the game, your cards go back into the deck, and the last player left wins.
 - **Works on phones**: touch-friendly layout, swipe through a long hand.
 - **Sound**: separate switches for the music and the sound effects.
+
+## Android app
+
+Download [`ouno.apk`](https://github.com/Ojasv24/Uno/releases/latest/download/ouno.apk) from the [latest release](https://github.com/Ojasv24/Uno/releases/latest) on your phone and open it. Android may ask you to allow installing apps from your browser. Players on the app and in the browser can play in the same room.
 
 ## How to play
 
