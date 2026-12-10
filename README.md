@@ -8,13 +8,19 @@
 
 ## Screenshots
 
-| Game table | How to play |
+| Your turn: the cards you can play light up | Tap once to lift a card, tap again to play it |
 |---|---|
-| ![A game with four players](docs/screenshots/game.png) | ![The rules sheet](docs/screenshots/how-to-play.png) |
+| ![Four players at the table, with the playable cards highlighted](docs/screenshots/your-turn.png) | ![A lifted red 7 with a "Tap to play" hint](docs/screenshots/play-card.png) |
 
-| Phone | Phone: rules |
+| Open an invite link and pick a name | Everyone meets in the room, then anyone can start |
 |---|---|
-| <img src="docs/screenshots/mobile-home.png" width="300" alt="Home screen on a phone"> | <img src="docs/screenshots/mobile-how-to-play.png" width="300" alt="Rules on a phone"> |
+| ![Joining room 3937 from an invite link](docs/screenshots/invite.png) | ![The room with four players and the Start Game button](docs/screenshots/lobby.png) |
+
+| How to play, built in | On a phone |
+|---|---|
+| ![The rules sheet](docs/screenshots/how-to-play.png) | ![The game table on a phone held sideways](docs/screenshots/mobile-game.png) |
+
+<p align="center"><img src="docs/screenshots/mobile-home.png" width="280" alt="The home screen on a phone"></p>
 
 ## Features
 
